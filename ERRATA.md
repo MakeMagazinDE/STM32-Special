@@ -24,3 +24,10 @@ Die folgende Abbildung zeigt die korrekte Verbindung:
 **Wichtig:** Achtet beim Anschließen auf die tatsächliche Pinbelegung eures ST-Link-Adapters. Die Anordnung der Anschlüsse kann je nach Modell abweichen.
 
 Wir bitten um Entschuldigung für den Fehler.
+
+### Seite 94 – USB und Echtzeituhr
+
+**Schlecht lesbare Pinbeschriftungen:** Die Beschriftungen der Bluepill-Anschlüsse sind in der abgedruckten Fritzing-Abbildung nur schwer zu erkennen.
+
+Eine höher aufgelöste Version des Verdrahtungsbildes steht [hier auf GitHub](12-USB-und-Echtzeituhr/echtzeituhr_breadboard_1.png) zur Verfügung.
+
