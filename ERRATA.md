@@ -25,6 +25,10 @@ Die folgende Abbildung zeigt die korrekte Verbindung:
 
 Wir bitten um Entschuldigung für den Fehler.
 
+### Seite 66 – Die Bluepill als VGA-Spielkonsole, Bild 3
+
+Das vertikale Synchronisationssignal (VSync, Pin 14 des VGA-Anschlusses, violette Leitung) muss mit PB6 statt mit PB8 der Bluepill verbunden werden. Der Anschluss des horizontalen Synchronisationssignals (HSync) an PA9 ist korrekt.
+
 ### Seite 94 – USB und Echtzeituhr
 
 **Schlecht lesbare Pinbeschriftungen:** Die Beschriftungen der Bluepill-Anschlüsse sind in der abgedruckten Fritzing-Abbildung nur schwer zu erkennen.
